@@ -4,7 +4,7 @@ Model (IRENA/IEA-PVPS 2016 convention): modules installed in year y with
 mass M_y reach end of life according to a Weibull distribution with shape
 alpha and Weibull scale (characteristic life) ETA; early-loss alpha = 2.4928, regular-loss alpha =
 5.3759. A central scenario mixes both with a weight pi calibrated on the
-Eurostat PV-panel WEEE collection series (2016-2018).
+Eurostat PV-panel WEEE collection series (2016-2024).
 """
 import json
 from pathlib import Path

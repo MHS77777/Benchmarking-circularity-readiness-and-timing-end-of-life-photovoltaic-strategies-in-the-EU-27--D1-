@@ -1,0 +1,9 @@
+# Exact versions of the run that verified release 2.0.0 (28 December 2026, Python 3.13.18, Linux, two cores).
+# requirements.txt gives the minimum versions; use this file to match the verification run.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+requests==2.34.2

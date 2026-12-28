@@ -1,0 +1,505 @@
+{
+ "oql": "get works with (photovoltaic AND (AHP OR MCDM OR TOPSIS OR stemmed \"multi-criteria\" OR fuzzy) AND (stemmed \"end-of-life\" OR stemmed \"waste management\" OR recycling) AND (alternative OR selection OR strategy)) in the title or abstract",
+ "reproduce_url": "https://api.openalex.org/?oql=get%20works%20with%20(photovoltaic%20AND%20(AHP%20OR%20MCDM%20OR%20TOPSIS%20OR%20stemmed%20%22multi-criteria%22%20OR%20fuzzy)%20AND%20(stemmed%20%22end-of-life%22%20OR%20stemmed%20%22waste%20management%22%20OR%20recycling)%20AND%20(alternative%20OR%20selection%20OR%20strategy))%20in%20the%20title%20or%20abstract",
+ "total_results": 40,
+ "page": 1,
+ "returned": 20,
+ "next_page": 2,
+ "query": "(fuzzy OR \"multi-criteria\" OR MCDM OR AHP OR TOPSIS) AND photovoltaic AND (\"end-of-life\" OR \"waste management\" OR recycling) AND (strategy OR alternative OR selection)",
+ "mode": "keyword",
+ "search_in": "title_and_abstract",
+ "filter": "title_and_abstract.search:(fuzzy OR \"multi-criteria\" OR MCDM OR AHP OR TOPSIS) AND photovoltaic AND (\"end-of-life\" OR \"waste management\" OR recycling) AND (strategy OR alternative OR selection)",
+ "pulled_works": "excluded by default (retracted, withdrawn or removed works); set include_pulled=true to include them",
+ "sort": "relevance_score:desc",
+ "results": [
+  {
+   "id": "W7164853705",
+   "doi": "10.6084/m9.figshare.32677854",
+   "title": "Selection of Photovoltaic Panel Recycling Processes: A Comparative Study Using AHP and TOPSIS",
+   "year": 2026,
+   "type": "dataset",
+   "is_traditional": false,
+   "venue": "Figshare",
+   "venue_id": "S4377196282",
+   "cited_by_count": 0,
+   "is_oa": true,
+   "oa_url": "https://figshare.com/articles/dataset/Selection_of_Photovoltaic_Panel_Recycling_Processes_A_Comparative_Study_Using_AHP_and_TOPSIS/32677854",
+   "relevance_score": 41.339,
+   "openalex_url": "https://openalex.org/W7164853705",
+   "authors": [
+    "Francisco Emerson De Sousa Nunes",
+    "Washington Luiz Rodrigues de Queiroz",
+    "Francisco Fábio Gomes Silva Junior",
+    "Luciano Aguiar Trévia Júnior",
+    "Daniel de Oliveira Alencar"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": true
+  },
+  {
+   "id": "W4407808747",
+   "doi": "10.3390/su17051828",
+   "title": "A Multi-Criteria AHP Framework for Solar PV End-of-Life Management",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Sustainability",
+   "venue_id": "S10134376",
+   "cited_by_count": 15,
+   "fwci": 1.68,
+   "is_oa": true,
+   "oa_url": "https://www.mdpi.com/2071-1050/17/5/1828/pdf?version=1740132787",
+   "relevance_score": 40.339,
+   "openalex_url": "https://openalex.org/W4407808747",
+   "authors": [
+    "Wadhah Alzahmi (American University of Sharjah)",
+    "Malick Ndiaye (American University of Sharjah)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W4390481608",
+   "doi": "10.1109/mena-sc54044.2023.10374487",
+   "title": "AHP Decision-Making Approach for Solar Photovoltaic (PV) Modules End-Of-Life (EOL) Disposition Strategies",
+   "year": 2023,
+   "type": "conference-paper",
+   "is_traditional": true,
+   "parent_works": [
+    {
+     "id": "W4390481084",
+     "title": "2023 Middle East and North Africa Solar Conference (MENA-SC)",
+     "link_type": "subwork"
+    }
+   ],
+   "venue": "Middle East and North Africa Solar Conference (MENA-SC)",
+   "venue_id": "S7407105433",
+   "cited_by_count": 2,
+   "fwci": 0.93,
+   "is_oa": false,
+   "relevance_score": 33.045,
+   "openalex_url": "https://openalex.org/W4390481608",
+   "authors": [
+    "Wadhah Alzahmi (American University of Sharjah)",
+    "Malick Ndiaye (American University of Sharjah)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W7222789644",
+   "doi": "10.31963/elekterika.v22i2.6361",
+   "title": "Optimizing Battery Ownership Strategies for B3 Waste Management in Off-Grid Solar PV Systems Using Fuzzy-AHP",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Jurnal Teknologi Elekterika",
+   "venue_id": "S4210190774",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": true,
+   "oa_url": "https://jurnal.poliupg.ac.id/index.php/JTE/article/download/6361/4553",
+   "relevance_score": 27.734,
+   "openalex_url": "https://openalex.org/W7222789644",
+   "authors": [
+    "Erwin (Institut Teknologi PLN)",
+    "Zainal Arifin (Institut Teknologi PLN)",
+    "Joko Muslim (Institut Teknologi PLN)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": true
+  },
+  {
+   "id": "W4412804735",
+   "doi": "10.1016/j.ijhydene.2025.150610",
+   "title": "Assessment of End-of-Life solar photovoltaic module recycling techniques using q-Rung Orthopair fuzzy information measure induced group decision-making",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "International Journal of Hydrogen Energy",
+   "venue_id": "S48860480",
+   "cited_by_count": 6,
+   "fwci": 2.1,
+   "is_oa": false,
+   "relevance_score": 27.611,
+   "openalex_url": "https://openalex.org/W4412804735",
+   "authors": [
+    "Raili Basu (National Institute of Technology Agartala)",
+    "Sayanta Chakraborty (National Institute of Technology Agartala)",
+    "Apu Kumar Saha (National Institute of Technology Agartala)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W7170328226",
+   "doi": "10.1016/j.asoc.2026.116055",
+   "title": "Type-2 generalized spherical fuzzy-based decision support system and its application in photovoltaic module waste management strategy evaluation",
+   "year": 2026,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Applied Soft Computing",
+   "venue_id": "S140556538",
+   "cited_by_count": 1,
+   "fwci": 1.94,
+   "is_oa": false,
+   "relevance_score": 25.848,
+   "openalex_url": "https://openalex.org/W7170328226",
+   "authors": [
+    "Rajdip Mahajan (National Institute of Technology Agartala)",
+    "Abhijit Baidya (National Institute of Technology Agartala)",
+    "Pinki Majumder (National Institute of Technology Agartala)",
+    "Muhammet Deveci (Sogang University)",
+    "Uttam Kumar Bera (National Institute of Technology Agartala)",
+    "+1 more"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W4206308307",
+   "doi": "10.1016/j.energy.2022.123207",
+   "title": "Anticipatory life cycle analysis framework for sustainable management of end-of-life crystalline silicon photovoltaic panels",
+   "year": 2022,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Energy",
+   "venue_id": "S2497375143",
+   "cited_by_count": 76,
+   "fwci": 2.64,
+   "is_oa": true,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0360544222001104/pdf",
+   "relevance_score": 25.148,
+   "openalex_url": "https://openalex.org/W4206308307",
+   "authors": [
+    "Kishore Ganesan (Universitat Politècnica de Catalunya)",
+    "César Valderrama (Universitat Politècnica de Catalunya)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W4402216507",
+   "doi": "10.1080/15567036.2024.2396025",
+   "title": "An integrated approach for optimal location selection of recycling plant to handle the growing photovoltaic waste",
+   "year": 2024,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Energy Sources Part A Recovery Utilization and Environmental Effects",
+   "venue_id": "S4210188153",
+   "cited_by_count": 5,
+   "fwci": 0.31,
+   "is_oa": false,
+   "relevance_score": 24.544,
+   "openalex_url": "https://openalex.org/W4402216507",
+   "authors": [
+    "Ahmad Rafiquee (Indian Institute of Technology Dhanbad)",
+    "Iffah Nazihah Binti Mustaffa (University of Technology Malaysia)",
+    "Shabbiruddin (Bihar Engineering University)",
+    "Shahin Perween (Ranchi University)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W4408605689",
+   "doi": "10.1016/j.scs.2025.106316",
+   "title": "Sustainable location selection for photovoltaic waste recycling centers: An extended MULTIMOORA approach",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Sustainable Cities and Society",
+   "venue_id": "S163634330",
+   "cited_by_count": 15,
+   "fwci": 5.24,
+   "is_oa": false,
+   "relevance_score": 24.067,
+   "openalex_url": "https://openalex.org/W4408605689",
+   "authors": [
+    "Xingya Zhang (Taiyuan University of Technology)",
+    "Jing Li (Taiyuan University of Technology)",
+    "Nan Wang (Taiyuan University of Technology)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W7162679030",
+   "doi": "10.1016/j.foohum.2026.101275",
+   "title": "A Koch snowflake-based fuzzy decision framework for solar panel waste management strategies in food manufacturing systems",
+   "year": 2026,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Food and Humanity",
+   "venue_id": "S4387287124",
+   "cited_by_count": 1,
+   "fwci": 1.94,
+   "is_oa": false,
+   "relevance_score": 21.68,
+   "openalex_url": "https://openalex.org/W7162679030",
+   "authors": [
+    "Serkan Eti (Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi)",
+    "Serhat Yüksel (Khazar University)",
+    "Hasan Dınçer (Khazar University)",
+    "Edanur Ergün (Istanbul Medipol University)",
+    "Harun Çetinkaya (Istanbul Medipol University)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W7160444946",
+   "doi": "10.1007/978-3-032-14960-2_93",
+   "title": "Decision-Support Frameworks for Industrial Symbiosis Practices in Photovoltaic Waste Management",
+   "year": 2026,
+   "type": "conference-paper",
+   "is_traditional": true,
+   "parent_works": [
+    {
+     "id": "W7160426339",
+     "title": "WASTES: Solutions, Treatments and Opportunities",
+     "link_type": "subwork"
+    }
+   ],
+   "venue": "Springer proceedings in earth and environmental sciences",
+   "venue_id": "S4210212056",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": false,
+   "relevance_score": 20.971,
+   "openalex_url": "https://openalex.org/W7160444946",
+   "authors": [
+    "Marcela Jorio (University of Minho)",
+    "António Amaral (INESC TEC)",
+    "Ferreira Paula (University of Minho)"
+   ],
+   "primary_topic": "Sustainable Industrial Ecology",
+   "has_abstract": false
+  },
+  {
+   "id": "W4417495542",
+   "doi": "10.1016/j.jclepro.2025.147347",
+   "title": "Dynamic suitability site selection and policy pathway for decommissioned photovoltaic recycling in China: Integrating spherical fuzzy sets and dynamic computable general equilibrium model",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Journal of Cleaner Production",
+   "venue_id": "S58516903",
+   "cited_by_count": 6,
+   "fwci": 0.68,
+   "is_oa": false,
+   "relevance_score": 20.516,
+   "openalex_url": "https://openalex.org/W4417495542",
+   "authors": [
+    "Jianling Li (Guizhou Minzu University)",
+    "Juan He (Guizhou Minzu University)",
+    "Jianli Zhou (Xinjiang University)",
+    "Zihan Xu (Xinjiang University)",
+    "Zhiming Zhong (University of Arizona)",
+    "+1 more"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": false
+  },
+  {
+   "id": "W7168081658",
+   "doi": "10.1007/978-981-95-7584-8_3",
+   "title": "Novel Score Function Enriched Quartic Fuzzy Group Decision-Making Framework on Assessment of Solar Photovoltaic Module Recycling Technology",
+   "year": 2026,
+   "type": "book-chapter",
+   "is_traditional": true,
+   "parent_works": [
+    {
+     "id": "W7168108575",
+     "title": "Intelligence at the Interface: Data-Centric Methods for Sensing, Modeling, and Decision Support",
+     "link_type": "subwork"
+    }
+   ],
+   "venue": "Emerging trends in mechatronics",
+   "venue_id": "S4393919284",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": false,
+   "relevance_score": 19.527,
+   "openalex_url": "https://openalex.org/W7168081658",
+   "authors": [
+    "Raili Basu (National Institute of Technology Agartala)",
+    "Sayanta Chakraborty (National Institute of Technology Agartala)",
+    "Apu Kumar Saha (National Institute of Technology Agartala)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W7204265875",
+   "doi": "10.1016/j.jclepro.2026.149291",
+   "title": "A decision-support framework for structuring and assessing photovoltaic panel recycling costs in emerging economies",
+   "year": 2026,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Journal of Cleaner Production",
+   "venue_id": "S58516903",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": true,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0959652626018329/pdf",
+   "relevance_score": 15.984,
+   "openalex_url": "https://openalex.org/W7204265875",
+   "authors": [
+    "Maria Cristina Diniz (Pontifícia Universidade Católica do Paraná)",
+    "Juliano Munik (Pontifícia Universidade Católica do Paraná)",
+    "Jones Luís Schaefer (Pontifícia Universidade Católica do Paraná)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W7167691224",
+   "doi": "10.1016/j.jece.2026.124794",
+   "title": "Life cycle assessment of different recycling routes for waste photovoltaic polyethylene terephthalate",
+   "year": 2026,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Journal of environmental chemical engineering",
+   "venue_id": "S2764859491",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.2139/ssrn.7077679",
+   "relevance_score": 15.804,
+   "openalex_url": "https://openalex.org/W7167691224",
+   "authors": [
+    "Zhisheng Huang (Central South University)",
+    "Xiangming Xion (Central South University)",
+    "Zhe Huang",
+    "Jujun Ruan (Southeast University)",
+    "Yi Yang (Central South University)"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": false
+  },
+  {
+   "id": "W4413268216",
+   "doi": "10.1007/978-3-031-97985-9_32",
+   "title": "Towards a Circular Solar PV Supply Chain: A Performance Evaluation Based on Spherical Fuzzy TOPSIS Approach",
+   "year": 2025,
+   "type": "conference-paper",
+   "is_traditional": true,
+   "parent_works": [
+    {
+     "id": "W4412897164",
+     "title": "Intelligent and Fuzzy Systems: Artificial Intelligence in Human-Centric, Resilient & Sustainable Industries, Proceedings of the INFUS 2025 Conference, Volume 1",
+     "link_type": "subwork"
+    }
+   ],
+   "venue": "Lecture notes in networks and systems",
+   "venue_id": "S4210169156",
+   "cited_by_count": 2,
+   "fwci": 1.4,
+   "is_oa": false,
+   "relevance_score": 15.632,
+   "openalex_url": "https://openalex.org/W4413268216",
+   "authors": [
+    "Yağmur Arıöz (Ankara Yıldırım Beyazıt University)",
+    "İbrahim Yılmaz (Ankara Yıldırım Beyazıt University)",
+    "Ahmet Suha Hancioglu (Ankara Yıldırım Beyazıt University)"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": false
+  },
+  {
+   "id": "W4387781701",
+   "doi": "10.3390/smartcities6050128",
+   "title": "Optimal Water Management Strategies: Paving the Way for Sustainability in Smart Cities",
+   "year": 2023,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Smart Cities",
+   "venue_id": "S4210184358",
+   "cited_by_count": 153,
+   "fwci": 11.27,
+   "is_oa": true,
+   "oa_url": "https://www.mdpi.com/2624-6511/6/5/128/pdf?version=1697613827",
+   "relevance_score": 12.221,
+   "openalex_url": "https://openalex.org/W4387781701",
+   "authors": [
+    "Ayat-Allah Bouramdane (International University of Rabat)"
+   ],
+   "primary_topic": "Water resources management and optimization",
+   "has_abstract": true
+  },
+  {
+   "id": "W4407985353",
+   "doi": "10.1002/gch2.202400300",
+   "title": "Comprehensive Assessment of Technological Challenges In Photovoltaic Waste Recovery In India Using Principal Component Analysis and Analytic Hierarchy Process Models",
+   "year": 2025,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Global Challenges",
+   "venue_id": "S4210214099",
+   "cited_by_count": 6,
+   "fwci": 0.67,
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1002/gch2.202400300",
+   "relevance_score": 11.914,
+   "openalex_url": "https://openalex.org/W4407985353",
+   "authors": [
+    "Dinesh Yadav (Delhi Skill and Entrepreneurship University)",
+    "Sanjeev Kumar (Delhi Skill and Entrepreneurship University)",
+    "Prabhu Paramasivam (Saveetha University)",
+    "Praveen Kumar Kanti (Chandigarh University)",
+    "Rupesh Gupta (Chitkara University)",
+    "+1 more"
+   ],
+   "primary_topic": "Photovoltaic Systems and Sustainability",
+   "has_abstract": true
+  },
+  {
+   "id": "W7153250465",
+   "doi": "10.3390/su18083750",
+   "title": "Optimizing Material Recovery from Photovoltaic Waste: A Performance Ranking Using Hybrid BWM-PROMETHEE II",
+   "year": 2026,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Sustainability",
+   "venue_id": "S10134376",
+   "cited_by_count": 8,
+   "fwci": 15.62,
+   "is_oa": true,
+   "oa_url": "https://www.mdpi.com/2071-1050/18/8/3750/pdf?version=1775809209",
+   "relevance_score": 10.698,
+   "openalex_url": "https://openalex.org/W7153250465",
+   "authors": [
+    "Roxana-Mariana Nechita (Universitatea Națională de Știință și Tehnologie Politehnica București)",
+    "Dana Corina Deselnicu (Universitatea Națională de Știință și Tehnologie Politehnica București)",
+    "Valentina-Daniela Băjenaru (Universitatea Națională de Știință și Tehnologie Politehnica București)",
+    "Simona-Elena Istrițeanu (Universitatea Națională de Știință și Tehnologie Politehnica București)",
+    "Cozmin Adrian Cristoiu (Universitatea Națională de Știință și Tehnologie Politehnica București)",
+    "+1 more"
+   ],
+   "primary_topic": "Multi-Criteria Decision Making",
+   "has_abstract": true
+  },
+  {
+   "id": "W4395459076",
+   "doi": "10.1002/pip.3809",
+   "title": "Photovoltaics literature survey (No. 191)",
+   "year": 2024,
+   "type": "article",
+   "is_traditional": true,
+   "venue": "Progress in Photovoltaics Research and Applications",
+   "venue_id": "S148178125",
+   "cited_by_count": 0,
+   "fwci": 0,
+   "is_oa": true,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pip.3809",
+   "relevance_score": 10.59,
+   "openalex_url": "https://openalex.org/W4395459076",
+   "authors": [
+    "Ziv Hameiri (UNSW Sydney)"
+   ],
+   "primary_topic": "Silicon and Solar Cell Technologies",
+   "has_abstract": true
+  }
+ ]
+}

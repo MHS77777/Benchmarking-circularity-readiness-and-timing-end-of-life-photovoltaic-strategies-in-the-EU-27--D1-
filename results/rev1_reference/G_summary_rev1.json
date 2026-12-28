@@ -1,0 +1,300 @@
+{
+ "N12": {
+  "n_specs": 72,
+  "tau_min": 0.1566951566951567,
+  "tau_median": 0.6666666666666667,
+  "share_top3": {
+   "EL": 0.931,
+   "BG": 0.653,
+   "CY": 0.319,
+   "DE": 0.444,
+   "MT": 0.097,
+   "PT": 0.014,
+   "CZ": 0.097,
+   "ES": 0.153,
+   "SK": 0.069,
+   "DK": 0.014,
+   "RO": 0.042,
+   "IT": 0.167
+  },
+  "share_specs_EL_first": 0.6944444444444444,
+  "share_specs_top3_is_EL_BG_CY": 0.2916666666666667,
+  "one_departure": [
+   {
+    "spec": "minmax|product|w0.25|per_capita",
+    "tau_vs_primary": 0.8746438746438747,
+    "top5": "EL,BG,CY,MT,SK"
+   },
+   {
+    "spec": "minmax|product|w0.5|absolute",
+    "tau_vs_primary": 0.8575498575498577,
+    "top5": "EL,DE,BG,CY,ES"
+   },
+   {
+    "spec": "minmax|product|w0.75|per_capita",
+    "tau_vs_primary": 0.8347578347578348,
+    "top5": "EL,BG,DE,CY,MT"
+   },
+   {
+    "spec": "minmax|arithmetic|w0.5|per_capita",
+    "tau_vs_primary": 0.891737891737892,
+    "top5": "EL,BG,DE,CY,MT"
+   },
+   {
+    "spec": "minmax|minimum|w0.5|per_capita",
+    "tau_vs_primary": 0.6695156695156697,
+    "top5": "EL,BG,SK,ES,DK"
+   },
+   {
+    "spec": "ratio_to_best|product|w0.5|per_capita",
+    "tau_vs_primary": 1.0,
+    "top5": "EL,BG,CY,DE,MT"
+   },
+   {
+    "spec": "raw_score|product|w0.5|per_capita",
+    "tau_vs_primary": 0.5555555555555557,
+    "top5": "EL,DE,BG,CZ,IT"
+   },
+   {
+    "spec": "rank_percentile|product|w0.5|per_capita",
+    "tau_vs_primary": 0.7037037037037038,
+    "top5": "EL,BG,CY,MT,PT"
+   }
+  ],
+  "readiness_variants": [
+   {
+    "variant": "readiness_2023_window",
+    "tau_vs_primary": 0.6866096866096868,
+    "top5": "EL,CY,DK,BG,LU",
+    "tau_readiness_vs_primary": 0.7150997150997151
+   },
+   {
+    "variant": "readiness_projected_to_onset",
+    "tau_vs_primary": 0.33333333333333337,
+    "top5": "EL,CY,LU,DK,RO",
+    "tau_readiness_vs_primary": 0.4074074074074075
+   },
+   {
+    "variant": "readiness_pv_weee_capacity",
+    "tau_vs_primary": 0.6125356125356126,
+    "top5": "EL,CY,MT,HU,IT",
+    "tau_readiness_vs_primary": 0.6011396011396013
+   }
+  ]
+ },
+ "N13": {
+  "p_top3_is_EL_BG_CY_layerB_common": 0.9752,
+  "p_top3_is_EL_BG_CY_joint_common": 0.7244918918918919,
+  "p_exact_order_EL_BG_CY_joint_common": 0.5855567567567568,
+  "n_joint_draws_common": 185000,
+  "n_joint_draws_EL_not_first_common": 0,
+  "n_layerB_draws_EL_not_first_common": 0,
+  "p_top3_is_EL_BG_CY_layerB_independent": 0.5308,
+  "p_top3_is_EL_BG_CY_joint_independent": 0.38046486486486486,
+  "p_exact_order_EL_BG_CY_joint_independent": 0.2202,
+  "n_joint_draws_independent": 185000,
+  "n_joint_draws_EL_not_first_independent": 15477,
+  "n_layerB_draws_EL_not_first_independent": 182,
+  "joint_common": {
+   "EL": {
+    "p_rank1": 1.0,
+    "p_top3": 1.0,
+    "p_top5": 1.0,
+    "rank_p5": 1.0,
+    "rank_p50": 1.0,
+    "rank_p95": 1.0
+   },
+   "BG": {
+    "p_rank1": 0.0,
+    "p_top3": 0.921,
+    "p_top5": 1.0,
+    "rank_p5": 2.0,
+    "rank_p50": 2.0,
+    "rank_p95": 5.0
+   },
+   "CY": {
+    "p_rank1": 0.0,
+    "p_top3": 0.8,
+    "p_top5": 0.882,
+    "rank_p5": 2.0,
+    "rank_p50": 3.0,
+    "rank_p95": 8.0
+   },
+   "DE": {
+    "p_rank1": 0.0,
+    "p_top3": 0.189,
+    "p_top5": 0.391,
+    "rank_p5": 3.0,
+    "rank_p50": 6.0,
+    "rank_p95": 14.0
+   },
+   "MT": {
+    "p_rank1": 0.0,
+    "p_top3": 0.074,
+    "p_top5": 0.756,
+    "rank_p5": 3.0,
+    "rank_p50": 4.0,
+    "rank_p95": 10.0
+   },
+   "DK": {
+    "p_rank1": 0.0,
+    "p_top3": 0.012,
+    "p_top5": 0.462,
+    "rank_p5": 4.0,
+    "rank_p50": 6.0,
+    "rank_p95": 14.0
+   },
+   "CZ": {
+    "p_rank1": 0.0,
+    "p_top3": 0.004,
+    "p_top5": 0.161,
+    "rank_p5": 4.0,
+    "rank_p50": 10.0,
+    "rank_p95": 22.0
+   },
+   "ES": {
+    "p_rank1": 0.0,
+    "p_top3": 0.001,
+    "p_top5": 0.141,
+    "rank_p5": 4.0,
+    "rank_p50": 7.0,
+    "rank_p95": 11.0
+   },
+   "SK": {
+    "p_rank1": 0.0,
+    "p_top3": 0.0,
+    "p_top5": 0.033,
+    "rank_p5": 6.0,
+    "rank_p50": 10.0,
+    "rank_p95": 21.0
+   },
+   "IT": {
+    "p_rank1": 0.0,
+    "p_top3": 0.0,
+    "p_top5": 0.096,
+    "rank_p5": 5.0,
+    "rank_p50": 14.0,
+    "rank_p95": 21.0
+   },
+   "PT": {
+    "p_rank1": 0.0,
+    "p_top3": 0.0,
+    "p_top5": 0.075,
+    "rank_p5": 5.0,
+    "rank_p50": 7.0,
+    "rank_p95": 11.0
+   }
+  },
+  "layerB_common_p_top3": {
+   "BG": 1.0,
+   "CY": 0.975,
+   "DE": 0.025,
+   "EL": 1.0
+  },
+  "layerA_only_p_top3": {
+   "BG": 0.919,
+   "CY": 0.811,
+   "DE": 0.189,
+   "EL": 1.0,
+   "MT": 0.081
+  },
+  "archetypes": {
+   "k_chosen": {
+    "2": 22,
+    "4": 9,
+    "6": 6
+   },
+   "mean_share_same": 0.8678678678678678,
+   "states_below_0.8": {
+    "EE": 0.19,
+    "FI": 0.65,
+    "FR": 0.59,
+    "DE": 0.59,
+    "IT": 0.19
+   },
+   "exploratory_k2_only": {
+    "n_specs": 22,
+    "mean_share_same": 0.9090909090909088,
+    "states_below_0.8": {
+     "EE": 0.32,
+     "FI": 0.41,
+     "IT": 0.32
+    },
+    "leader_membership_share": {
+     "AT": 1.0,
+     "BE": 1.0,
+     "HR": 0.05,
+     "CZ": 0.05,
+     "DK": 0.14,
+     "EE": 0.32,
+     "FI": 0.55,
+     "FR": 1.0,
+     "DE": 1.0,
+     "IT": 0.32,
+     "LV": 0.05,
+     "LU": 1.0,
+     "NL": 1.0,
+     "SK": 0.05,
+     "SI": 0.05,
+     "ES": 0.05
+    }
+   },
+   "leader_membership_share": {
+    "AT": 0.84,
+    "BE": 1.0,
+    "HR": 0.03,
+    "CZ": 0.03,
+    "DK": 0.08,
+    "EE": 0.19,
+    "FI": 0.32,
+    "FR": 0.59,
+    "DE": 0.59,
+    "IT": 0.19,
+    "LV": 0.03,
+    "LU": 1.0,
+    "NL": 1.0,
+    "SK": 0.03,
+    "SI": 0.03,
+    "ES": 0.03
+   },
+   "median_onset_split": 2035.0,
+   "threshold_shift": {
+    "threshold_2034": {
+     "n_EW": 8,
+     "n_LW": 11,
+     "switch": [
+      "CY",
+      "PT"
+     ]
+    },
+    "threshold_2035": {
+     "n_EW": 10,
+     "n_LW": 9,
+     "switch": []
+    },
+    "threshold_2036": {
+     "n_EW": 14,
+     "n_LW": 5,
+     "switch": [
+      "FI",
+      "HR",
+      "HU",
+      "SE"
+     ]
+    }
+   }
+  }
+ },
+ "N14": {
+  "spearman_readiness_vs_pv_capture": 0.44418349543643165,
+  "n_pv_capture": 21,
+  "spearman_readiness_vs_capacity_all_proxies": 0.7783882783882784,
+  "spearman_readiness_vs_capacity_nonshared_proxies": 0.5970695970695971,
+  "removed_proxies": [
+   "CE_EMP",
+   "CE_INV",
+   "MW_RECYCLING",
+   "WEEE_RCYRATE"
+  ]
+ }
+}

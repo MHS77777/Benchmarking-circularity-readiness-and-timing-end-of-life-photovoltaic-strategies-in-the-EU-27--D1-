@@ -4,9 +4,11 @@ DFSS over U = {a1..a7} alternatives, E = {C1..C9} criteria, T = {H1, H2, H3},
 with fuzzy (triangular) values carried through normalisation and weighted
 aggregation; defuzzified by graded mean (l + 4m + u)/6 for ranking.
 
-Institutional criteria C1-C4 come from the Delphi panel (file
-data/expert_ratings.csv). Until responses arrive, data/expert_ratings_PLACEHOLDER.csv
-is used and every output is labelled PLACEHOLDER.
+Institutional criteria C1-C4 come from public-data proxies (layer_c_proxies.py); these are the
+results reported in the paper (output files labelled _proxy). An optional expert track is kept
+for future work: if data/expert_ratings.csv exists, it is run as a validation of the proxies.
+data/expert_ratings_PLACEHOLDER.csv and data/expert_ratings_TEMPLATE.csv, written below, only
+show the input format of that track; no result reads them.
 """
 import itertools
 import json
@@ -42,7 +44,7 @@ A_T = {"H1": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C9"],
 # Linguistic scale -> TFN (as in questionnaire)
 LING = {"VL": (0, 0, 0.25), "L": (0, 0.25, 0.5), "M": (0.25, 0.5, 0.75), "H": (0.5, 0.75, 1), "VH": (0.75, 1, 1)}
 
-# Literature-informed indicative TFNs for quantified criteria, by horizon (PROVISIONAL - cite/verify)
+# Literature-informed indicative TFNs for quantified criteria, by horizon (sources in the comments below and in Supplement S2.4)
 LIT = {
     # C5 net treatment cost (EUR/t). Anchors: D'Adamo et al. (2017) recycling cost 8-19 EUR/m2 (~500-1200 EUR/t at
     # 16 kg/m2); Markert et al. (2020) FRELP private EoL cost USD 6.7/m2 vs recovered-material value USD 13.6/m2
@@ -84,7 +86,7 @@ def scale_cost(t, factor):
     t = np.asarray(t, dtype=float)
     out = np.where(t >= 0, t * factor, t / factor)
     return np.sort(out)
-# Criterion-group weights (placeholder until Delphi section 6): institutional 0.40, economic 0.15, environmental 0.30, social 0.15
+# Criterion-group weights (authors' setting; varied in analysis N16 of Revision 1): institutional 0.40, economic 0.15, environmental 0.30, social 0.15
 GROUP_W = {"inst": 0.40, "econ": 0.15, "env": 0.30, "soc": 0.15}
 
 
@@ -274,7 +276,8 @@ def run(expert_file, label):
 
 
 def make_placeholder():
-    """Structured placeholder ratings (single pseudo-expert), clearly labelled. Replace with Delphi data."""
+    """Example ratings in the input format of the optional expert track (single pseudo-expert), clearly labelled.
+    Not read by the pipeline."""
     # (C1, C2, C3, C4) by archetype and horizon, per alternative
     P = {
         "L": {"H1": {"a1": "HMHH", "a2": "MMMH", "a3": "MLMM", "a4": "HHHH", "a5": "MLMH", "a6": "HHHH", "a7": "MHML"},

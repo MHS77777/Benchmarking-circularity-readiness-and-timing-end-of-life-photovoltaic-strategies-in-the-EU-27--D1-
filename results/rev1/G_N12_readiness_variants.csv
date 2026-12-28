@@ -1,0 +1,4 @@
+variant,tau_vs_primary,top5,tau_readiness_vs_primary
+readiness_2023_window,0.6866096866096868,"EL,CY,DK,BG,LU",0.7150997150997151
+readiness_projected_to_onset,0.33333333333333337,"EL,CY,LU,DK,RO",0.4074074074074075
+readiness_pv_weee_capacity,0.6125356125356126,"EL,CY,MT,HU,IT",0.6011396011396013

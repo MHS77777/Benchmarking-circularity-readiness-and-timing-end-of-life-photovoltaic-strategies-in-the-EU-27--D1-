@@ -1,0 +1,42 @@
+{
+  "title": "Will Europe's circular economy be ready for its solar waste wave? Code, data and results (EU-27 circularity readiness and end-of-life photovoltaic strategies with dynamic fuzzy soft sets)",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "<p>Code, frozen input data, processed panels, model outputs and documentation for the article &ldquo;Will Europe's circular economy be ready for its solar waste wave? Benchmarking circularity readiness and timing end-of-life photovoltaic strategies in the EU-27 with dynamic fuzzy soft sets&rdquo; (<em>Renewable and Sustainable Energy Reviews</em>, manuscript RSER-D-26-08753, under review).</p><p>The study has three layers. Layer A benchmarks the circularity of the 27 member states on the Eurostat circular economy monitoring framework over 2012&ndash;2023 with a dynamic fuzzy soft set, in which the set of active indicators changes between windows. Layer B projects end-of-life photovoltaic module mass to 2050 with a Weibull cohort model whose mixture of early-loss and regular-loss curves is fitted to Eurostat collection statistics. A readiness-gap index couples the two, and Layer C ranks seven end-of-life strategies by country group and decade.</p><p>Contents: Python code for the three layers and for the robustness analyses added in revision (N1&ndash;N18); the frozen Eurostat and World Bank API responses and the processed panels built from them; all result files, including the Monte Carlo draws; the analysis plan for the revision with the SHA-256 hash recorded before the code was run, and the log of departures from it; the protocol and records of the literature searches; a Google Colab notebook. All random seeds are fixed in the code. <code>./reproduce.sh</code> regenerates every result from the frozen data without network access in about one minute and checks the revision's summary values against the reference run.</p><p>Version 2.0.0 accompanies the first revision of the manuscript. The version that accompanied the first submission (1.1.0, October 2026) was published on GitHub only.</p>",
+  "creators": [
+    {
+      "name": "Saeed, Muhammad Haris",
+      "affiliation": "Department of Chemistry, University of Management and Technology, Lahore, Pakistan"
+    },
+    {
+      "name": "Saeed, Muhammad",
+      "affiliation": "Department of Mathematics, University of Management and Technology, Lahore, Pakistan"
+    },
+    {
+      "name": "Hassan, Sadaf Ul",
+      "affiliation": "Department of Chemistry, COMSATS University Islamabad, Lahore Campus, Lahore, Pakistan"
+    },
+    {
+      "name": "Habib, Muhammad Salman",
+      "affiliation": "Institute of Knowledge Services, Center for Creative Convergence Education, Hanyang University ERICA Campus, Ansan, South Korea"
+    },
+    {
+      "name": "Ullah, Mehran",
+      "affiliation": "School of Business and Creative Industries, University of the West of Scotland, Paisley, United Kingdom"
+    },
+    {
+      "name": "Khan, Zeshan Aslam",
+      "affiliation": "International Graduate School of Artificial Intelligence, National Yunlin University of Science and Technology, Douliu, Taiwan"
+    }
+  ],
+  "keywords": [
+    "circular economy",
+    "photovoltaic end-of-life",
+    "dynamic fuzzy soft sets",
+    "multi-criteria decision analysis",
+    "Eurostat monitoring framework",
+    "European Union"
+  ]
+}

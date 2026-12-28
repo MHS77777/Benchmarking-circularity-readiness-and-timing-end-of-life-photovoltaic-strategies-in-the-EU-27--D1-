@@ -1,5 +1,11 @@
 cff-version: 1.2.0
-title: "Will Europe's circular economy be ready for its solar waste wave? Analysis repository (EU-27 circularity readiness and end-of-life PV strategies, dynamic fuzzy soft sets)"
+message: "If you use this repository, please cite it and the associated article (Renewable and Sustainable Energy Reviews, manuscript RSER-D-26-08753, under review)."
+type: software
+title: "Will Europe's circular economy be ready for its solar waste wave? Code, data and results (EU-27 circularity readiness and end-of-life photovoltaic strategies with dynamic fuzzy soft sets)"
+version: 2.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/MHS77777/Benchmarking-circularity-readiness-and-timing-end-of-life-photovoltaic-strategies-in-the-EU-27--D1-"
 authors:
   - family-names: Saeed
     given-names: Muhammad Haris
@@ -7,6 +13,9 @@ authors:
   - family-names: Saeed
     given-names: Muhammad
     affiliation: Department of Mathematics, University of Management and Technology, Lahore, Pakistan
+  - family-names: Hassan
+    given-names: Sadaf Ul
+    affiliation: Department of Chemistry, COMSATS University Islamabad, Lahore Campus, Lahore, Pakistan
   - family-names: Habib
     given-names: Muhammad Salman
     affiliation: Institute of Knowledge Services, Center for Creative Convergence Education, Hanyang University ERICA Campus, Ansan, South Korea
@@ -16,7 +25,11 @@ authors:
   - family-names: Khan
     given-names: Zeshan Aslam
     affiliation: International Graduate School of Artificial Intelligence, National Yunlin University of Science and Technology, Douliu, Taiwan
-date-released: 2026-10-30
-version: 1.1.0
-license: MIT
-message: "If you use this repository, please cite the associated manuscript (Renewable and Sustainable Energy Reviews, submitted)."
+keywords:
+  - circular economy
+  - photovoltaic end-of-life
+  - dynamic fuzzy soft sets
+  - multi-criteria decision analysis
+  - Eurostat monitoring framework
+  - European Union
+abstract: "Code, frozen input data, processed panels, model outputs, analysis plan and log of departures for a three-layer study of the EU-27: a benchmark of national circularity on the Eurostat monitoring framework (2012-2023) with dynamic fuzzy soft sets, a cohort projection of end-of-life photovoltaic module mass to 2050, a readiness-gap index that couples the two, and a ranking of seven end-of-life strategies by country group and decade. One command regenerates every result from the frozen public data."

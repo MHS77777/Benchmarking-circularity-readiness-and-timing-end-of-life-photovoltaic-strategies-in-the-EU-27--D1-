@@ -1,0 +1,17 @@
+\begin{table*}[pos=t]\centering\footnotesize
+\caption{What changes when the dynamic fuzzy soft set is replaced by a simpler method. Agreement with the primary result is Kendall's $\tau_b$. Layer A: per-window agreement is given for the 2012, 2016, 2020 and 2023 windows; shifts count member states moving three or more places in the global ranking; top eight refers to the eight highest-ranked states.}
+\label{tab:baselines}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}p{6.4cm}cccc@{}}\toprule
+Method & Global $\tau_b$ & Per-window $\tau_b$ & Shifts $\geq 3$ & Top eight \\ \midrule
+\multicolumn{5}{@{}l}{\emph{Layer A: global ranking of 27 member states}} \\
+Pooled composite (all window--indicator pairs) & 0.98 & -- & 0 & 8 of 8 \\
+Retrospective full-panel composite (20 indicators in every window) & 0.71 & 0.57, 0.58, 0.64, 0.89 & 12 & 7 of 8 (EE out, HR in) \\
+Common-core composite (indicators active in every window) & 0.86 & 0.93, 0.87, 0.82, 0.71 & 8 & 8 of 8 \\
+Fuzzy TOPSIS per window & 0.79 & 0.77, 0.78, 0.82, 0.74 & 9 & 8 of 8 \\
+\midrule\multicolumn{5}{@{}l}{\emph{Layer C: ranking of seven strategies in nine archetype--horizon cells}} \\
+Method & Mean $\tau_b$ & Cells with a different order & Same first & Same top two \\ \midrule
+Fuzzy TOPSIS per horizon & 0.96 & 4 of 9 & 9 of 9 & 9 of 9 \\
+Crisp weighted sum per horizon & 0.94 & 5 of 9 & 9 of 9 & 9 of 9 \\
+All nine criteria active in every horizon & 0.95 & 5 of 9 & 9 of 9 & 7 of 9 \\
+\bottomrule\end{tabular}\end{adjustbox}
+\end{table*}
